@@ -1,0 +1,45 @@
+DATA CLEANING AND PREPROCESSING - SUMMARY
+
+Input file: raw_sales_data.csv
+Output file: cleaned_sales_data.csv
+
+RECORD COUNTS
+Rows before cleaning : 42
+Rows after cleaning  : 40
+Exact duplicates removed: 2
+
+MISSING VALUES
+Missing cells before cleaning: 9
+Missing cells after cleaning : 33
+
+CLEANING OPERATIONS
+1. Standardized column names to lowercase_with_underscores.
+2. Removed leading and trailing spaces from text values.
+3. Standardized gender values to Male, Female, or Unknown.
+4. Standardized country names (for example, USA -> United States).
+5. Standardized payment method labels.
+6. Converted order_date to a consistent date type and output format dd-mm-yyyy.
+7. Converted quantity and unit_price to numeric values.
+8. Treated invalid or impossible numeric values as missing.
+9. Filled missing categorical values with Unknown.
+10. Filled missing quantity and unit_price values with their respective medians.
+11. Kept missing email and invalid/missing order dates blank instead of guessing.
+12. Removed exact duplicate rows.
+13. Created total_amount = quantity * unit_price.
+
+FINAL DATA TYPES
+order_id          string[python]
+customer_name     string[python]
+gender                    object
+country                   object
+order_date        datetime64[ns]
+product           string[python]
+quantity                   int64
+unit_price               Float64
+payment_method            object
+email             string[python]
+total_amount             Float64
+
+NOTE
+This is a practice sales dataset created for demonstrating the internship task.
+The cleaning rules are documented and should be adjusted for a real business dataset.

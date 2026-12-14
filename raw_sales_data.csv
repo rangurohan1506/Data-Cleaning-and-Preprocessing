@@ -1,0 +1,43 @@
+Order ID,Customer Name,Gender,Country,Order Date,Product,Quantity,Unit Price,Payment Method,Email
+ORD001,Aarav Sharma,Male,india,2026-01-05,Laptop,1.0,55000.0,UPI,aarav@example.com
+ORD002,Diya Reddy, female ,India,05/01/2026,Mobile,2.0,18000.0,upi,diya@example.com
+ORD003,Kabir Khan,M ,INDIA,2026/01/07,Headphones,3.0,1500.0,Credit Card,kabir@example.com
+ORD004,  Meera Patel ,female, india ,08-01-2026,Keyboard,1.0,2200.0,credit card,meera@example.com
+ORD005,Ishaan Rao,Male,USA,not available,Monitor,1.0,12000.0,Debit Card,ishaan@example.com
+ORD006,Anaya Das,FEMALE,India,10/01/2026,Mouse,2.0,700.0,Cash,anaya@example.com
+ORD007,Vivaan Gupta,male,India,2026-01-11,Laptop,,52000.0,UPI,vivaan@example.com
+ORD008,Sara Ali,Female, united kingdom ,12-01-2026,Tablet,1.0,21000.0,PayPal,sara@example.com
+ORD009,Arjun Nair,M,india,2026-01-13,Mobile,1.0,19000.0,upi ,arjun@example.com
+ORD010,Ira Singh,female,INDIA,,Headphones,2.0,1600.0,Cash,ira@example.com
+ORD011,Reyansh Jain,Male,IND,2026-01-15,Monitor,1.0,11500.0,Debit Card,reyansh@example.com
+ORD012,Myra Thomas,Female,Canada,16-01-2026,Keyboard,2.0,2500.0,credit-card,myra@example.com
+ORD013,Atharv Verma,M,India,2026/01/17,Mouse,two,650.0,UPI,atharv@example.com
+ORD014,Kiara Bose,F,India,2026.01.18,Laptop,1.0,56000.0,upi,kiara@example.com
+ORD015,Advik Menon,Male,United States,2026-01-19,Tablet,1.0,20500.0,PayPal,advik@example.com
+ORD016,Saanvi Iyer,Female,India,20-01-2026,Mobile,2.0,17500.0,Cash,saanvi@example.com
+ORD017,Rudra Paul,Male,India,2026-01-21,Headphones,4.0,1400.0,debit card,rudra@example.com
+ORD018,Aadhya Roy,Female,UK,22/01/2026,Monitor,1.0,13000.0,Credit Card,aadhya@example.com
+ORD019,Krishna Raju,M,India,2026-01-23,Keyboard,1.0,,UPI,krishna@example.com
+ORD020,Pari Kapoor,F,India,24-01-2026,Mouse,2.0,750.0,CASH,pari@example.com
+ORD021,Dev Malhotra,Male,India,2026-01-25,Laptop,1.0,54000.0,UPI,dev@example.com
+ORD022,Tara Sethi,Female,Canada,26/01/26,Tablet,1.0,22000.0,PayPal,tara@example.com
+ORD023,Yuvaan Gill,Male,India,2026-01-27,Mobile,1.0,18500.0,Credit Card,yuvaan@example.com
+ORD024,Navya Shetty,Female,India,28-01-2026,Headphones,2.0,"1,550",UPI,navya@example.com
+ORD025,Om Prakash,Male,India,2026/01/29,Monitor,1.0,11800.0,Debit Card,om@example.com
+ORD026,,Female,UK,30/01/2026,Keyboard,1.0,2400.0,Cash,riya@example.com
+ORD027,Dhruv Bhat,Male,India,2026-01-31,Mouse,3.0,680.0,UPI,dhruv@example.com
+ORD028,Siya Dutta,,India,01-02-2026,Laptop,1.0,53000.0,Credit Card,siya@example.com
+ORD029,Ayaan Sheikh,Male,USA,2026-02-02,Mobile,1.0,19500.0,PayPal,ayaan@example.com
+ORD030,Misha Kulkarni,Female,,03/02/2026,Tablet,1.0,21500.0,UPI,misha@example.com
+ORD031,Neil Fernandes,Male,India,2026-02-04,Headphones,2.0,1450.0,Cash,neil@example.com
+ORD032,Zara Qureshi,Female,Canada,05-02-2026,,1.0,12500.0,Debit Card,zara@example.com
+ORD033,Rohan Das,Male,India,2026-02-06,Keyboard,1.0,2350.0,UPI,rohan@example.com
+ORD034,Avni Mishra,Female,India,07/02/2026,Mouse,2.0,720.0,,avni@example.com
+ORD035,Kian Mehta,Male,India,2026-02-08,Laptop,1.0,57000.0,UPI,kian@example.com
+ORD036,Nitya Rao,Female,UK,09-02-2026,Mobile,1.0,18200.0,Cash,
+ORD037,Samar Roy,Male,India,2026-02-10,Tablet,1.0,20800.0,PayPal,samar@example.com
+ORD038,Aisha Khan,Female,India,11/02/2026,Headphones,-2,1500.0,UPI,aisha@example.com
+ORD039,Vihaan Shah,Male,USA,2026-02-12,Monitor,1.0,-100,Debit Card,vihaan@example.com
+ORD040,Pihu Sen,Female,India,13-02-2026,Keyboard,2.0,2250.0,Credit Card,pihu.sen at example.com
+ORD003,Kabir Khan,M ,INDIA,2026/01/07,Headphones,3.0,1500.0,Credit Card,kabir@example.com
+ORD011,Reyansh Jain,Male,IND,2026-01-15,Monitor,1.0,11500.0,Debit Card,reyansh@example.com

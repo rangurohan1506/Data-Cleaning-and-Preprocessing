@@ -1,0 +1,13 @@
+FIRST 10 ROWS OF CLEANED DATASET
+
+order_id customer_name gender        country order_date    product  quantity  unit_price payment_method              email  total_amount
+  ORD001  Aarav Sharma   Male          India 01-05-2026     Laptop         1     55000.0            UPI  aarav@example.com       55000.0
+  ORD002    Diya Reddy Female          India        NaN     Mobile         2     18000.0            UPI   diya@example.com       36000.0
+  ORD003    Kabir Khan   Male          India        NaN Headphones         3      1500.0    Credit Card  kabir@example.com        4500.0
+  ORD004   Meera Patel Female          India        NaN   Keyboard         1      2200.0    Credit Card  meera@example.com        2200.0
+  ORD005    Ishaan Rao   Male  United States        NaN    Monitor         1     12000.0     Debit Card ishaan@example.com       12000.0
+  ORD006     Anaya Das Female          India        NaN      Mouse         2       700.0           Cash  anaya@example.com        1400.0
+  ORD007  Vivaan Gupta   Male          India 01-11-2026     Laptop         1     52000.0            UPI vivaan@example.com       52000.0
+  ORD008      Sara Ali Female United Kingdom        NaN     Tablet         1     21000.0         PayPal   sara@example.com       21000.0
+  ORD009    Arjun Nair   Male          India        NaN     Mobile         1     19000.0            UPI  arjun@example.com       19000.0
+  ORD010     Ira Singh Female          India        NaN Headphones         2      1600.0           Cash    ira@example.com        3200.0
